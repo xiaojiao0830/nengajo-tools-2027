@@ -25,7 +25,6 @@ A bilingual guide to choosing a Japanese New Year card workflow. The directory a
 - [ヨセッティ](https://www.yosetti.com/) — Japanese online group cards for occasions such as farewells. 送別などに使えるオンライン寄せ書き。
 - [Kudoboard](https://www.kudoboard.com/) — Online group eCards and workplace recognition boards. 職場での感謝やお祝いに使えるグループカード。
 - [GroupTogether](https://www.grouptogether.com/) — Online group cards with group gifting options. グループカードや共同ギフトを用意できるサービス。
-
 - [Greetings Island 寄せ書きカード](https://www.greetingsisland.com/ja/group-cards) — Collect messages on a shared group card. リンクを共有して一枚のカードにメッセージを集められます。
 - [スゴヨセ](https://sugoyose.jp/feature/online) — Collect messages via a shared link, with web, PDF and printed book options. URLで寄せ書きを集め、Web・PDF・製本で贈れます。
 - [ChordOne オンライン寄せ書き](https://chordone.jp/features/yosegaki.html) — Create shared boards that participants can sign without an account. 参加者は登録せずに寄せ書きを書き込めます。
@@ -34,10 +33,9 @@ A bilingual guide to choosing a Japanese New Year card workflow. The directory a
 
 ### Card design and eCards / デザイン・電子カード
 
-- [Greetings Island](https://www.greetingsisland.com/cards/holidays/new-year) — Browse and personalize New Year card designs. 新年のカードのデザインを選び、文面をカスタマイズできる。
+- [Greetings Island – New Year card designs（新年カードのデザイン）](https://www.greetingsisland.com/cards/holidays/new-year) — Browse and personalize New Year card designs. 新年のカードのデザインを選び、文面をカスタマイズできる。
 - [123 Greetings](https://www.123greetings.com/events/new_year/) — Browse New Year eCards and greetings. 新年の電子カードやあいさつを選んで送れる。
 - [Kittl](https://www.kittl.com/create/cards) — Create custom card layouts in a web editor. ブラウザ上でカードのレイアウトを作成できる。
-
 - [はがきデザインキット2027](https://nenga.yu-bin.jp/design_kit/) — Japan Post’s tool for designing 2027 nengajo. 日本郵便の2027年向け年賀状デザインツールです。
 - [ブラザー Web年賀状キット2027](https://online.brother.co.jp/ot/nenga/) — Design a 2027 nengajo in your browser. ブラウザで2027年の年賀状を作れます。
 
